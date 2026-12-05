@@ -106,10 +106,10 @@ body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f
 						<h1>管理人のひとこと</h1>
 						<!--
 							【追記方法】（更新履歴と同じ運用です）
-							1. 今ここにある最新の <div class="entry"> ～ </div> を丸ごと切り取り、
+							1. ここに並んでいる2件のうち、下側（古い方）の <div class="entry"> ～ </div> を丸ごと切り取り、
 							   下の「過去のひとこと」の中、<summary> 行のすぐ下（一番上）に貼り付けます。
-							2. この位置に次の雛形を貼り付け、日付と本文を書き換えます。
-							   TOPに表示するのは常に最新1件だけです。過去分は削除せず残します。
+							2. この位置（1件目の上）に次の雛形を貼り付け、日付と本文を書き換えます。
+							   TOPに表示するのは常に最新2件です。過去分は削除せず残します。
 
 							<div class="entry">
 								<span class="date">YYYY/MM/DD</span>
@@ -120,13 +120,13 @@ body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f
 							<span class="date">2026/12/05</span>
 							<p>12/01、ウォーレンバフェットお亡くなりに・・・ご冥福をお祈りいたします</p>
 						</div>
+						<div class="entry">
+							<span class="date">2026/11/20</span>
+							<p>DungeonPlayer2のアップデートは出来たが、中国向けの条件が厳しくなった様だ。難しい時代に入りましたね・・・</p>
+						</div>
 
 						<details class="past-diary">
 							<summary>過去のひとこと</summary>
-							<div class="entry">
-								<span class="date">2026/11/20</span>
-								<p>DungeonPlayer2のアップデートは出来たが、中国向けの条件が厳しくなった様だ。難しい時代に入りましたね・・・</p>
-							</div>
 							<div class="entry">
 								<span class="date">2026/11/18</span>
 								<p>MTGアリーナでスタートレック入りデッキで奮闘中。スタートレックあまり知らないが、面白いセットだね。</p>
