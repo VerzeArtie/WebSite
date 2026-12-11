@@ -47,6 +47,8 @@
 .featured p, .diary p, .site-intro p{ float:none }
 .featured > a, .diary .entry{ clear:both; display:block }
 .featured .links img{ height:40px; width:auto }
+/* Android版クローズドテスト告知（2026/12/11追加、募集終了後は削除） */
+.featured p.notice{ font-size:0.9rem; padding-left:8px; border-left:3px solid var(--accent) }
 .diary .entry{ border-top:1px dashed rgba(0,0,0,0.12); padding-top:8px; margin-top:8px }
 .diary .entry:first-of-type{ border-top:0; padding-top:0 }
 .diary .entry .date{ display:inline-block; float:none; margin-bottom:4px }
@@ -96,6 +98,7 @@ body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f
 						<h1>DungeonPlayer2</h1>
 						<a href="dungeonplayer2/index.html"><img class="title" src="dungeonplayer2/title.png" alt="DungeonPlayer2"></a>
 						<p>iPhone向けに配信中のダンジョン探索RPGです。エリア・アイテム一覧などの攻略情報は専用ページにまとめています。</p>
+						<p class="notice">Android版のクローズドテスト参加者を募集中です。<a href="dungeonplayer2/index.html">詳しくはこちら</a></p>
 						<div class="links">
 							<a href="https://apps.apple.com/jp/app/id6745701290" target="_blank" rel="noopener noreferrer"><img src="image/AppleStore_logo.png" alt="App Store で入手"></a>
 							<a href="dungeonplayer2/index.html">DungeonPlayer2 のページへ</a>
