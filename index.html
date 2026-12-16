@@ -62,6 +62,16 @@
 body{ background:#eef3f9 }
 body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f9 url("image/bg-snowfield.svg") center bottom / cover no-repeat }
 .top-stack section{ box-shadow:0 4px 14px rgba(15,23,42,0.08) }
+/* 1000ヒット・キリ番（2026/12/16追加） */
+.site-intro p.notice{ font-size:0.9rem; padding-left:8px; border-left:3px solid var(--accent) }
+footer .kiriban{ margin:4px 0 0; font-size:12px; color:#dbe7f5; letter-spacing:0.05em; animation:kiriban-fade 1.6s ease-out both }
+footer .kiriban a{ color:#9cc7f0 }
+footer .kiriban .hit{ background:linear-gradient(90deg,#dbe7f5 0%,#dbe7f5 40%,#ffffff 50%,#dbe7f5 60%,#dbe7f5 100%); background-size:300% 100%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:kiriban-shine 3.2s ease-in-out 0.6s 2 }
+@keyframes kiriban-fade{ from{ opacity:0; transform:translateY(4px) } to{ opacity:1; transform:none } }
+@keyframes kiriban-shine{ from{ background-position:100% 0 } to{ background-position:0 0 } }
+.kiriban-snow{ position:fixed; top:-1em; z-index:10; pointer-events:none; color:#ffffff; text-shadow:0 0 3px rgba(43,108,176,0.5); animation:kiriban-fall linear forwards }
+@keyframes kiriban-fall{ to{ transform:translateY(105vh) rotate(180deg); opacity:0.2 } }
+@media (prefers-reduced-motion: reduce){ footer .kiriban, footer .kiriban .hit{ animation:none } .kiriban-snow{ display:none } }
 </style>
 </head>
 <body>
@@ -91,6 +101,8 @@ body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f
 					<h1>AltomoSoftについて</h1>
 					<p>AltomoSoft は、管理人 Zhalman が個人で運営しているサイトです。<br>
 					自作ゲーム「DungeonPlayer」シリーズの情報を中心に、ゲームレビューや思考形成ノートなどを気ままに掲載しています。</p>
+					<!-- 1000ヒット告知（2026/12/16追加）。1000番の報告が済んだら、この1行は削除してOKです -->
+					<p class="notice">おかげさまで、まもなく1000ヒットです。1000番を踏まれた方は、よろしければ<a href="mailto:zhalman@altomosoft.com?subject=%E3%82%AD%E3%83%AA%E7%95%AA%E5%A0%B1%E5%91%8A">メール</a>でご一報ください。</p>
 				</section>
 
 				<div class="top-row">
@@ -120,16 +132,20 @@ body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f
 							</div>
 						-->
 						<div class="entry">
-							<span class="date">2026/12/11</span>
-							<p>麻枝准さんが亡くなりました。ショックが大き過ぎる・・・ご冥福をお祈りいたします</p>
+							<span class="date">2026/12/16</span>
+							<p>気がつけばカウンターが900を超えていました。のんびり更新のサイトですが、見に来てくださる方がいるのは本当に嬉しいです。1000番の方、ぜひご一報を！</p>
 						</div>
 						<div class="entry">
-							<span class="date">2026/12/05</span>
-							<p>12/01、ウォーレンバフェットお亡くなりに・・・ご冥福をお祈りいたします</p>
+							<span class="date">2026/12/11</span>
+							<p>麻枝准さんが亡くなりました。ショックが大き過ぎる・・・ご冥福をお祈りいたします</p>
 						</div>
 
 						<details class="past-diary">
 							<summary>過去のひとこと</summary>
+							<div class="entry">
+								<span class="date">2026/12/05</span>
+								<p>12/01、ウォーレンバフェットお亡くなりに・・・ご冥福をお祈りいたします</p>
+							</div>
 							<div class="entry">
 								<span class="date">2026/11/20</span>
 								<p>DungeonPlayer2のアップデートは出来たが、中国向けの条件が厳しくなった様だ。難しい時代に入りましたね・・・</p>
@@ -144,6 +160,11 @@ body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f
 
 				<h2 class="top-heading">更新履歴</h2>
 				<article>
+					<section>
+						<span class="date">2026/12/16</span>
+						<h1>【お知らせ】</h1>
+						<p>【お知らせ】まもなく1000ヒットです。キリ番報告のお願いを掲載しました。</p>
+					</section>
 					<section>
 						<a href="diary.html" style="text-decoration:none;color:inherit;display:block">
 							<span class="date">2026/12/15</span>
@@ -172,18 +193,18 @@ body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f
 							<p>【DungeonPlayer2】Android版のテスターを募集しています。</p>
 						</a>
 					</section>
-					<section>
-						<a href="diary.html" style="text-decoration:none;color:inherit;display:block">
-							<span class="date">2026/12/08</span>
-							<h1>【日記】</h1>
-							<p>【日記】MTGの禁止改定について を追加しました。</p>
-						</a>
-					</section>
 				</article>
 
 				<details class="past-updates">
-					<summary>過去の更新（21件）</summary>
+					<summary>過去の更新（22件）</summary>
 					<article>
+						<section>
+							<a href="diary.html" style="text-decoration:none;color:inherit;display:block">
+								<span class="date">2026/12/08</span>
+								<h1>【日記】</h1>
+								<p>【日記】MTGの禁止改定について を追加しました。</p>
+							</a>
+						</section>
 						<section>
 							<a href="diary.html" style="text-decoration:none;color:inherit;display:block">
 								<span class="date">2026/12/05</span>
@@ -348,7 +369,55 @@ body::before{ content:""; position:fixed; inset:0; z-index:-1; background:#eef3f
     <div class="inner">
       <address>Copyright(C)2018-2026 AltomoSoft,Allright Reserved.</address>
       <iframe src="count/count.php" height="40" width="140" frameborder="0" scrolling="no" title="アクセスカウンタ" loading="lazy" style="display:block;margin:6px auto 0;border:0"></iframe>
+      <p id="kiriban" class="kiriban" hidden></p>
     </div>
   </footer>
+  <script>
+  /* 1000ヒット・キリ番のささやかな演出（2026/12/16追加）
+     カウンター(iframe)の数字を読み、1000以上なら「1000 HIT ありがとうございます」を表示。
+     キリ番（1000の倍数・1111などのゾロ目）ちょうどの時だけ、お祝いメッセージと小さな雪を降らせます。 */
+  (function(){
+    var frame = document.querySelector('footer iframe[src="count/count.php"]');
+    var box = document.getElementById('kiriban');
+    if(!frame || !box) return;
+    var done = false;
+    function isKiriban(n){ return n >= 1000 && (n % 1000 === 0 || /^(\d)\1+$/.test(String(n))); }
+    function snow(){
+      if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      for(var i = 0; i < 14; i++){
+        var f = document.createElement('span');
+        f.className = 'kiriban-snow';
+        f.textContent = '❄';
+        f.style.left = (Math.random() * 100) + 'vw';
+        f.style.fontSize = (10 + Math.random() * 10) + 'px';
+        f.style.animationDuration = (4 + Math.random() * 3) + 's';
+        f.style.animationDelay = (Math.random() * 2) + 's';
+        f.addEventListener('animationend', function(e){ e.target.remove(); });
+        document.body.appendChild(f);
+      }
+    }
+    function check(){
+      if(done) return;
+      var n;
+      try{
+        var t = frame.contentDocument.getElementById('total').textContent;
+        var m = t.match(/(\d+)\s*$/);
+        if(!m) return;
+        n = parseInt(m[1], 10);
+      }catch(e){ return; }
+      done = true;
+      if(isKiriban(n)){
+        box.innerHTML = '<span class="hit">' + n + ' HIT</span> キリ番です！おめでとうございます。よろしければ<a href="mailto:zhalman@altomosoft.com?subject=%E3%82%AD%E3%83%AA%E7%95%AA%E5%A0%B1%E5%91%8A%EF%BC%88' + n + '%EF%BC%89">ご一報</a>ください。';
+        box.hidden = false;
+        snow();
+      }else if(n >= 1000){
+        box.innerHTML = '<span class="hit">1000 HIT</span> ありがとうございます';
+        box.hidden = false;
+      }
+    }
+    frame.addEventListener('load', check);
+    check();
+  })();
+  </script>
 </body>
 </html>
