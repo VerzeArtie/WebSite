@@ -14,6 +14,8 @@
 - `assets/styles.css` … 全ページ共通スタイル
 - `assets/_nav.html` … **サイドメニューの原本**
 - `assets/menu.js` … スマホ用メニュー開閉
+- `assets/items.js` … アイテム一覧（`dp2_items.html`）用。種類別の4ページからカードを読み込んで混ぜて並べる。
+  **アイテムの追記・修正は `dp2_items_*.html` 側だけで行う**（一覧には自動で出る）。手元で確認するときは、ファイルを直接開かずローカルサーバー経由で開くこと
 - `assets/pages.css` … ページ個別スタイル。`.content-body` の `page-items` / `page-area` / `page-diary` でスコープ。
   対象ページに `<link rel="stylesheet" href="assets/pages.css">` が必要。
   **ページ固有のCSSは `<head>` に直接書かず、必ずここに追記すること**（共通ナビと衝突するため）

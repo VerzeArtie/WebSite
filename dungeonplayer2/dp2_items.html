@@ -17,7 +17,7 @@
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="assets/styles.css?v=20261223">
-<link rel="stylesheet" href="assets/pages.css?v=20261223">
+<link rel="stylesheet" href="assets/pages.css?v=20261224">
 </head>
 <body>
 <a class="skip-link" href="#main">本文へスキップ</a>
@@ -97,7 +97,7 @@
   <div class="content-body page-items" id="main">
   <header class="page-header">
     <h1>アイテム一覧</h1>
-    <p class="lead">種類ごとに、性能・価格・入手場所を載せています。終盤のエリアの分は折りたたんでいます。</p>
+    <p class="lead">すべてのアイテムを、入手できるエリア順に並べています。種類で絞り込む事もできます。</p>
   </header>
   <ul class="items-hub">
     <li><a href="dp2_items_weapon.html"><img src="images/Icon_Onehand_Sword.png" alt=""><strong>武器</strong><span>剣、槍、斧、爪、杖、魔導書、水晶、弓と両手武器</span></a></li>
@@ -105,6 +105,8 @@
     <li><a href="dp2_items_accessory.html"><img src="images/Icon_Accessory.png" alt=""><strong>アクセサリ</strong><span>腕輪、ペンダント、紋章など</span></a></li>
     <li><a href="dp2_items_potion.html"><img src="images/Icon_Potion.png" alt=""><strong>ポーション</strong><span>回復薬、戦闘用の薬、成長リキッド</span></a></li>
   </ul>
+  <div id="allItems"></div>
+  <div id="precious">
   <h2 class="items-area">貴重品</h2>
   <section class="items-grid">
     <article class="item-card">
@@ -126,8 +128,10 @@
     </article>
   </section>
   </div>
+  </div>
 </main>
 </div>
 <script src="assets/menu.js"></script>
+<script src="assets/items.js?v=20261224"></script>
 </body>
 </html>
