@@ -7,10 +7,14 @@ NAV=$(tr -d '\r' < assets/_nav.html)
 
 for f in index.html dp2_information.html dp2_gamesystem.html dp2_ein.html dp2_lana.html \
          dp2_billy.html dp2_eone.html dp2_adel.html dp2_town_anshet.html \
-         dp2_dungeon_esmiliagrassfield.html dp2_items.html dp2_param_core.html \
+         dp2_town_fazilcastle.html dp2_town_cotuhsye.html dp2_town_zhalman.html \
+         dp2_town_parmetysia.html \
+         dp2_dungeon_esmiliagrassfield.html dp2_items.html dp2_items_weapon.html \
+         dp2_items_armor.html dp2_items_accessory.html dp2_items_potion.html dp2_param_core.html \
          dp2_param_battle.html dp2_spell_fire.html dp2_spell_ice.html dp2_spell_light.html \
-         dp2_spell_shadow.html dp2_skill_warrior.html dp2_skill_guardian.html \
-         dp2_skill_martialarts.html dp2_skill_archery.html diary.html; do
+         dp2_spell_shadow.html dp2_spell_force.html dp2_spell_voidchant.html dp2_skill_warrior.html dp2_skill_guardian.html \
+         dp2_skill_martialarts.html dp2_skill_archery.html dp2_skill_truth.html \
+         dp2_skill_mindfulness.html diary.html; do
   [ -f "$f" ] || continue
   nav=$(printf '%s\n' "$NAV" | sed "/<li>/s|href=\"$f\"|href=\"$f\" class=\"active\"|")
   printf '%s\n' "$nav" > /tmp/_nav_active.$$

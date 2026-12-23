@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ポーション一覧 | Dungeon Player2</title>
+<meta name="description" content="Dungeon Player2 のポーション一覧。性能、価格、入手場所をエリア順に掲載しています。">
+<link rel="canonical" href="https://altomosoft.com/dungeonplayer2/dp2_items_potion.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AltomoSoft">
+<meta property="og:title" content="ポーション一覧 | Dungeon Player2">
+<meta property="og:description" content="Dungeon Player2 のポーション一覧。性能、価格、入手場所をエリア順に掲載しています。">
+<meta property="og:url" content="https://altomosoft.com/dungeonplayer2/dp2_items_potion.html">
+<meta property="og:image" content="https://altomosoft.com/dungeonplayer2/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="assets/styles.css?v=20261223">
+<link rel="stylesheet" href="assets/pages.css?v=20261223">
+</head>
+<body>
+<a class="skip-link" href="#main">本文へスキップ</a>
+<div class="app">
+<aside class="sidebar" id="sidebar">
+  <div class="brand"><a href="index.html">Dungeon Player2</a></div>
+  <div class="menu-scroll">
+    <nav class="menu" aria-label="サイトメニュー">
+      <ul>
+        <li><a href="index.html">トップ</a></li>
+        <li><a href="dp2_information.html">【お知らせ】</a></li>
+
+        <li class="section">・ゲームシステム</li>
+        <li><a href="dp2_gamesystem.html">基本システム</a></li>
+
+        <li class="section">・キャラクター</li>
+        <li><a href="dp2_ein.html">アイン・ウォーレンス</a></li>
+        <li><a href="dp2_lana.html">ラナ・アミリア</a></li>
+        <li><a href="dp2_billy.html">ビリー・ラキ</a></li>
+        <li><a href="dp2_eone.html">エオネ・フルネア</a></li>
+        <li><a href="dp2_adel.html">アデル・ブリガンディ</a></li>
+
+        <li class="section">・エリア一覧</li>
+        <li><a href="dp2_town_anshet.html">アンシェット街</a></li>
+        <li><a href="dp2_dungeon_esmiliagrassfield.html">エスミリア草原区域</a></li>
+        <li><a href="dp2_town_fazilcastle.html">ファージル宮殿</a></li>
+        <li><a href="dp2_town_cotuhsye.html">港町コチューシェ</a></li>
+        <li><a href="dp2_town_zhalman.html">ツァルマンの里</a></li>
+        <li><a href="dp2_town_parmetysia.html">パルメテイシア神殿</a></li>
+
+        <li class="section">・アイテム</li>
+        <li><a href="dp2_items.html">アイテム一覧</a></li>
+        <li><a href="dp2_items_weapon.html">武器</a></li>
+        <li><a href="dp2_items_armor.html">防具</a></li>
+        <li><a href="dp2_items_accessory.html">アクセサリ</a></li>
+        <li><a href="dp2_items_potion.html" class="active">ポーション</a></li>
+
+        <li class="section">・パラメタ</li>
+        <li><a href="dp2_param_core.html">コア</a></li>
+        <li><a href="dp2_param_battle.html">戦闘値</a></li>
+
+        <li class="section">・コマンド</li>
+        <li class="sub">魔法</li>
+        <li><a href="dp2_spell_fire.html">【炎】</a></li>
+        <li><a href="dp2_spell_ice.html">【氷】</a></li>
+        <li><a href="dp2_spell_light.html">【聖】</a></li>
+        <li><a href="dp2_spell_shadow.html">【闇】</a></li>
+        <li><a href="dp2_spell_force.html">【理】</a></li>
+        <li><a href="dp2_spell_voidchant.html">【空唱】</a></li>
+        <li class="sub">スキル</li>
+        <li><a href="dp2_skill_warrior.html">【戦士】</a></li>
+        <li><a href="dp2_skill_guardian.html">【護衛】</a></li>
+        <li><a href="dp2_skill_martialarts.html">【格闘】</a></li>
+        <li><a href="dp2_skill_archery.html">【弓術】</a></li>
+        <li><a href="dp2_skill_truth.html">【心眼】</a></li>
+        <li><a href="dp2_skill_mindfulness.html">【無心】</a></li>
+
+        <li class="section">・その他</li>
+        <li><a href="diary.html">開発者日記</a></li>
+      </ul>
+    </nav>
+  </div>
+  <div class="sidebar-footer">
+    2026 Altomo Software
+    <div class="contact">お問い合わせ: <a href="mailto:verze.artie@gmail.com">verze.artie@gmail.com</a></div>
+    <div class="social"><a href="https://x.com/Zhalman2026" target="_blank" rel="noopener">X (@Zhalman2026)</a></div>
+    <iframe src="count/count.php" height="70" width="140" frameborder="0" scrolling="no" title="アクセスカウンタ" loading="lazy"></iframe>
+  </div>
+</aside>
+<div class="overlay" id="overlay"></div>
+<main class="content">
+  <header class="content-header">
+    <button id="toggleMenu" class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">☰</button>
+    <p class="site-title"><a href="index.html">Dungeon Player2</a></p>
+    <a class="store-link" href="https://apps.apple.com/jp/app/id6745701290" target="_blank" rel="noopener">App Store で入手</a>
+  </header>
+  <div class="content-body page-items" id="main">
+  <header class="page-header">
+    <h1>ポーション一覧</h1>
+    <p class="lead">入手できるエリア順に並べています。パラメタを上げる成長リキッドも載せています。</p>
+  </header>
+  <nav class="items-toc" aria-label="エリア">
+    <a href="#area1">アンシェット街・エスミリア草原区域</a>
+    <a href="#area2">ファージル宮殿・ゴラトラム洞窟</a>
+    <a href="#area3">港町コチューシェ・神秘の森</a>
+    <a href="#area4">ツァルマンの里・オーランの塔</a>
+    <a href="#area5">パルメテイシア神殿・ヴェルガス海底神殿</a>
+    <a href="#area6">エデルガイゼン城</a>
+  </nav>
+  <h2 class="items-area" id="area1">アンシェット街・エスミリア草原区域</h2>
+  <section class="items-grid">
+    <article class="item-card">
+      <div class="item-thumb"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>小さい赤ポーション</h3><span class="badge">コモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">小さい赤ポーション。初心者の間は重宝する必需品。</p>
+        <div class="item-stats">
+          <span class="stat">ライフの回復量 60～80</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">150 GOLD</div>
+          <div class="meta2">入手場所: アンシェット街（ショップ）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>小さい青ポーション</h3><span class="badge">コモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">小さい青ポーション。初心者の間は重宝する必需品。ソウルポイント回復量30～40</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">150 GOLD</div>
+          <div class="meta2">入手場所: アンシェット街（ショップ）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>小さい緑ポーション</h3><span class="badge">コモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">小さい緑ポーション。初心者の間は重宝する必需品。スキルポイント回復量10～20</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">150 GOLD</div>
+          <div class="meta2">入手場所: アンシェット街（ショップ）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>耐熱ポーション</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">枯れた茎から抽出した耐熱成分を体液と融合させた薬。</p>
+        <div class="item-stats">
+          <span class="stat">【炎】耐性30%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">400 GOLD</div>
+          <div class="meta2">入手場所: アンシェット街（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>キュア・シール</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">治癒の効果を促す薬として調合した結果をシールの形状で作成。対象者にかかっている【猛毒】を解除し、ライフを回復する。</p>
+        <div class="item-stats">
+          <span class="stat">ライフの回復量 60～80【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">500 GOLD</div>
+          <div class="meta2">入手場所: アンシェット街（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>マジック・シール薬</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">赤い胞子内から魔法成分を摘出し、統合に成功。</p>
+        <div class="item-stats">
+          <span class="stat">魔法攻撃力5%ＵＰ。【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">700 GOLD</div>
+          <div class="meta2">入手場所: アンシェット街（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>成長リキッド【力】【技】【知】【体】【心】</h3><span class="badge">レア</span></div>
+        <div class="item-type">成長リキッド</div>
+        <p class="item-desc">能力の一部を成長促進させる薬。名前にあるパラメタが上昇する。</p>
+        <div class="item-stats">
+          <span class="stat">対応パラメタ +1～3</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: エスミリア草原区域</div>
+        </div>
+      </div>
+    </article>
+  </section>
+  <h2 class="items-area" id="area2">ファージル宮殿・ゴラトラム洞窟</h2>
+  <section class="items-grid">
+    <article class="item-card">
+      <div class="item-thumb"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>普通の赤ポーション</h3><span class="badge">コモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">普通の赤ポーション。一般的な戦闘において重宝する必需品。</p>
+        <div class="item-stats">
+          <span class="stat">ライフの回復量 300～450</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">400 GOLD</div>
+          <div class="meta2">入手場所: ファージル宮殿（ショップ）／ゴラトラム洞窟</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>普通の青ポーション</h3><span class="badge">コモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">普通の青ポーション。一般的な戦闘において重宝する必需品。ソウルポイント回復量160～240</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">400 GOLD</div>
+          <div class="meta2">入手場所: ファージル宮殿（ショップ）／ゴラトラム洞窟</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>普通の緑ポーション</h3><span class="badge">コモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">普通の緑ポーション。一般的な戦闘において重宝する必需品。スキルポイント回復量20～30</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">400 GOLD</div>
+          <div class="meta2">入手場所: ファージル宮殿（ショップ）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>レジスト・ポーション・プラス</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">アンバー素材からレジストに必要な成分を抽出し、薬品としての調合に成功させた。</p>
+        <div class="item-stats">
+          <span class="stat">ライフの回復量 300</span>
+          <span class="stat">【炎】耐性40%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">500 GOLD</div>
+          <div class="meta2">入手場所: ファージル宮殿（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>統合秘薬【活性】</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">統合された活性剤。医学的効果はなく、副作用もない。飲んだ者は不思議と集中力が増すとされている。</p>
+        <div class="item-stats">
+          <span class="stat">戦速率20%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">700 GOLD</div>
+          <div class="meta2">入手場所: ファージル宮殿（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>統合秘薬【上清】</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">統合された活性剤。副作用ではないが、戦闘後にある程度の疲労感は感じるので、気を付けて使用する事。</p>
+        <div class="item-stats">
+          <span class="stat">戦応率20%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">800 GOLD</div>
+          <div class="meta2">入手場所: ファージル宮殿（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>パテルマ・防魔ドリンク</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">怪しげな研究機関パテルマが作り上げた薬品。ドロリとした液状で飲んでも美味しくないが、魔法に対する耐性を高めてくれる。</p>
+        <div class="item-stats">
+          <span class="stat">魔防率20%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">900 GOLD</div>
+          <div class="meta2">入手場所: ファージル宮殿（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>清透水</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">純正透明色の液体で生成された回復ポーション。飲んだ者のライフを100%回復する。ただし1度使うと空となるが、次の日になれば自然発生によりポーションはまた使える様になる。</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: ゴラトラム洞窟</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>成長リキッドⅡ【力】【技】【知】【体】【心】</h3><span class="badge">レア</span></div>
+        <div class="item-type">成長リキッド</div>
+        <p class="item-desc">能力の一部を成長促進させる薬。名前にあるパラメタが上昇する。</p>
+        <div class="item-stats">
+          <span class="stat">対応パラメタ +5～10</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: ゴラトラム洞窟</div>
+        </div>
+      </div>
+    </article>
+  </section>
+  <h2 class="items-area" id="area3">港町コチューシェ・神秘の森</h2>
+  <section class="items-grid">
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>大きな赤ポーション</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">大きな赤ポーション。ある程度戦闘経験を積んだ者にとっては重宝する必需品。ライフ回復700～960</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">1000 GOLD</div>
+          <div class="meta2">入手場所: 港町コチューシェ（ショップ）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>大きな青ポーション</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">大きな青ポーション。ある程度戦闘経験を積んだ者にとっては重宝する必需品。ソウルポイント回復320～400</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">1000 GOLD</div>
+          <div class="meta2">入手場所: 港町コチューシェ（ショップ）／神秘の森</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>大きな緑ポーション</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">大きな緑ポーション。ある程度戦闘経験を積んだ者にとっては重宝する必需品。スキルポイント回復30～40</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">1000 GOLD</div>
+          <div class="meta2">入手場所: 港町コチューシェ（ショップ）／神秘の森</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>爽快ドリンク【Ｓ＆Ｓ】</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">スッキリ爽快（Speedy &amp; Splash!）頭と身体が冴えわたる！</p>
+        <div class="item-stats">
+          <span class="stat">魔攻率15%</span>
+          <span class="stat">戦速率15%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">2000 GOLD</div>
+          <div class="meta2">入手場所: 港町コチューシェ（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>痛快ドリンク【Ｄ＆Ｄ】</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">ガッツリ痛快（Dont &amp; DoIt!）身体中に力がみなぎる！</p>
+        <div class="item-stats">
+          <span class="stat">物攻率15%</span>
+          <span class="stat">戦速率15%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">2300 GOLD</div>
+          <div class="meta2">入手場所: 港町コチューシェ（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>神聖水</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">純濃度が高い青い液体で生成された回復ポーション。飲んだ者のマナを100%回復する。ただし1度使うと空となるが、次の日になれば自然発生によりポーションはまた使える様になる。</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: 神秘の森</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>神の依り代【蘇生】</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">神々の息吹をを探求するものが心を込めて作り上げた代物。そこに神は宿ると言われている。対象の生命をライフ10%状態で復活させる。【戦闘中専用】</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">5000 GOLD</div>
+          <div class="meta2">入手場所: 港町コチューシェ（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>古代栄樹の護法印</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">古代栄樹に与えられしは世界の加護。その加護を受けし者はマスターエッセンスを獲得すると言われている。</p>
+        <div class="item-stats">
+          <span class="stat">潜在率10%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">5200 GOLD</div>
+          <div class="meta2">入手場所: 港町コチューシェ（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>成長リキッドⅢ【力】【技】【知】【体】【心】</h3><span class="badge">レア</span></div>
+        <div class="item-type">成長リキッド</div>
+        <p class="item-desc">能力の一部を成長促進させる薬。名前にあるパラメタが上昇する。</p>
+        <div class="item-stats">
+          <span class="stat">対応パラメタ +20～30</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: 神秘の森</div>
+        </div>
+      </div>
+    </article>
+  </section>
+  <details class="spoiler" id="area4">
+  <summary>ツァルマンの里・オーランの塔（終盤のエリアです。押すと開きます）</summary>
+  <section class="items-grid">
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>巨大な赤ポーション</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">巨大な赤ポーション。歴戦の強者達が好んで携帯する必需品。ライフ回復1500～2300</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">3200 GOLD</div>
+          <div class="meta2">入手場所: ツァルマンの里（ショップ）／オーランの塔</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>巨大な青ポーション</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">巨大な青ポーション。歴戦の強者達が好んで携帯する必需品。ソウルポイント回復600～1000</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">3200 GOLD</div>
+          <div class="meta2">入手場所: ツァルマンの里（ショップ）／オーランの塔</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>巨大な緑ポーション</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">巨大な緑ポーション。歴戦の強者達が好んで携帯する必需品。スキルポイント回復40～50</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">3200 GOLD</div>
+          <div class="meta2">入手場所: ツァルマンの里（ショップ）／オーランの塔</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>伝統霊薬【脱闘】</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">不味く、苦く、戦闘中にこれを飲む事はある程度の勇気がいる。しかし、その耐性効果の度合いは事実として証明されるだろう。</p>
+        <div class="item-stats">
+          <span class="stat">【炎】耐性50%</span>
+          <span class="stat">【氷】耐性50%</span>
+          <span class="stat">【聖】耐性50%</span>
+          <span class="stat">【闇】耐性50%【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">7000 GOLD</div>
+          <div class="meta2">入手場所: ツァルマンの里（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>伝統霊薬【閉眼】</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">この霊薬を喰らう事で、眼および聴覚への神経が瞬間的に麻痺状態となる。ゆえに精神は研ぎ澄まされ、新たな自分自信を発見する事だろう。対象にかかっている【沈黙／束縛／スタン／麻痺／恐怖／眩暈】効果をすべて解除する。【戦闘中専用】</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">8000 GOLD</div>
+          <div class="meta2">入手場所: ツァルマンの里（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb uncommon"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>レクス・ミスティカル・ポーション</h3><span class="badge">アンコモン</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">古代の書物に記されていた内容を元に生成された劇薬。飲むと死ぬほどの激痛を伴うがその恩恵として、自己生命治癒力に関する能力が上昇する。対象にかかっている【猛毒／睡眠／凍結／鈍化／出血】効果をすべて解除する。</p>
+        <div class="item-stats">
+          <span class="stat">ライフを2000回復する。【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">9000 GOLD</div>
+          <div class="meta2">入手場所: ツァルマンの里（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>活湧水</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">純濃度が高い緑色の液体で生成された回復ポーション。飲んだ者のスキルポイントを100%回復する。ただし1度使うと空となるが、次の日になれば自然発生によりポーションはまた使える様になる。</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: オーランの塔</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>天の恩・森の恵</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">天と森が全ての生命を司る。この印を手の甲に添える事で、確かな生命力を感じ取る事ができるだろう。</p>
+        <div class="item-stats">
+          <span class="stat">ライフを2500</span>
+          <span class="stat">マナを500</span>
+          <span class="stat">スキルポイントを30回復する。【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">15000 GOLD</div>
+          <div class="meta2">入手場所: ツァルマンの里（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>成長リキッドⅣ【力】【技】【知】【体】【心】</h3><span class="badge">レア</span></div>
+        <div class="item-type">成長リキッド</div>
+        <p class="item-desc">能力の一部を成長促進させる薬。名前にあるパラメタが上昇する。</p>
+        <div class="item-stats">
+          <span class="stat">対応パラメタ +45～60</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: オーランの塔</div>
+        </div>
+      </div>
+    </article>
+  </section>
+  </details>
+  <details class="spoiler" id="area5">
+  <summary>パルメテイシア神殿・ヴェルガス海底神殿（終盤のエリアです。押すと開きます）</summary>
+  <section class="items-grid">
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>高品質の赤ポーション</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">高品質の赤ポーション。上級戦では常識で使用される必需品。ライフ回復3600～4500</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">5400 GOLD</div>
+          <div class="meta2">入手場所: パルメテイシア神殿（ショップ）／ヴェルガス海底神殿</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>高品質の青ポーション</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">高品質の青ポーション。上級戦では常識で使用される必需品。ソウルポイント回復1500～2000</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">5400 GOLD</div>
+          <div class="meta2">入手場所: パルメテイシア神殿（ショップ）／ヴェルガス海底神殿</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>高品質の緑ポーション</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">高品質の緑ポーション。上級戦では常識で使用される必需品。スキルポイント回復50～60</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">5400 GOLD</div>
+          <div class="meta2">入手場所: パルメテイシア神殿（ショップ）／ヴェルガス海底神殿</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>禁断の特効薬</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">治癒力もあり、耐性力もあり、持久力も上がる。神々に仕える神官達が丹精込めて製作しており、副作用の心配もない（と言われている）。</p>
+        <div class="item-stats">
+          <span class="stat">【炎】耐性70%</span>
+          <span class="stat">【氷】耐性70%</span>
+          <span class="stat">【聖】耐性70%</span>
+          <span class="stat">【闇】耐性70%</span>
+          <span class="stat">物防率20%</span>
+          <span class="stat">ライフを3000回復する。【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">16000 GOLD</div>
+          <div class="meta2">入手場所: パルメテイシア神殿（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>シール・オブ・アークパワー</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">神殿に仕えし者達よ。その内なる力を最大限に引き出すが良い。そして神の御霊に接するが良い。</p>
+        <div class="item-stats">
+          <span class="stat">物攻率30%</span>
+          <span class="stat">魔攻率30%</span>
+          <span class="stat">マナを1000回復する。【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">18000 GOLD</div>
+          <div class="meta2">入手場所: パルメテイシア神殿（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>シール・オブ・チューズン・パワー</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">神々を称えし者達よ。その信仰する心を確かなる容に変えよ。そして神の精神に接するが良い。</p>
+        <div class="item-stats">
+          <span class="stat">戦速率30%</span>
+          <span class="stat">戦応率30%</span>
+          <span class="stat">スキルポイントを40回復する。【戦闘中専用】</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">19000 GOLD</div>
+          <div class="meta2">入手場所: パルメテイシア神殿（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>僧院の秘薬【解呪】</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">福音を得るには、身体の体内に巣くう穢れを落とす必要がある。この秘薬はあらゆる身体低下に関連するエッセンス浄化してくれる。物攻率、物防率、魔攻率、魔防率、戦速率、戦応率、潜在率DOWNのBUFFを全て解除する。【戦闘中専用】</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">20000 GOLD</div>
+          <div class="meta2">入手場所: パルメテイシア神殿（合成）</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>成長リキッドⅤ【力】【技】【知】【体】【心】</h3><span class="badge">レア</span></div>
+        <div class="item-type">成長リキッド</div>
+        <p class="item-desc">能力の一部を成長促進させる薬。名前にあるパラメタが上昇する。</p>
+        <div class="item-stats">
+          <span class="stat">対応パラメタ +80～100</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: ヴェルガス海底神殿</div>
+        </div>
+      </div>
+    </article>
+  </section>
+  </details>
+  <details class="spoiler" id="area6">
+  <summary>エデルガイゼン城（終盤のエリアです。押すと開きます）</summary>
+  <section class="items-grid">
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>最高品質の赤ポーション</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">最高品質の赤ポーション。上位ランクを超えし者が手にする必需品。ライフ回復8000～12000</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">8500 GOLD</div>
+          <div class="meta2">入手場所: エデルガイゼン城</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>最高品質の青ポーション</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">最高品質の青ポーション。上位ランクを超えし者が手にする必需品。ソウルポイント回復3500～5000</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">8500 GOLD</div>
+          <div class="meta2">入手場所: エデルガイゼン城</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>最高品質の緑ポーション</h3><span class="badge">レア</span></div>
+        <div class="item-type">ポーション</div>
+        <p class="item-desc">最高品質の緑ポーション。上位ランクを超えし者が手にする必需品。スキルポイント回復60～70</p>
+        <div class="item-stats">
+        </div>
+        <div class="card-footer">
+          <div class="meta">8500 GOLD</div>
+          <div class="meta2">入手場所: エデルガイゼン城</div>
+        </div>
+      </div>
+    </article>
+    <article class="item-card">
+      <div class="item-thumb rare"><img src="images/Icon_Potion.png" alt="" loading="lazy"></div>
+      <div class="item-body">
+        <div class="item-title"><h3>成長リキッドⅥ【力】【技】【知】【体】【心】</h3><span class="badge">レア</span></div>
+        <div class="item-type">成長リキッド</div>
+        <p class="item-desc">能力の一部を成長促進させる薬。名前にあるパラメタが上昇する。</p>
+        <div class="item-stats">
+          <span class="stat">対応パラメタ +130～160</span>
+        </div>
+        <div class="card-footer">
+          <div class="meta">--</div>
+          <div class="meta2">入手場所: エデルガイゼン城</div>
+        </div>
+      </div>
+    </article>
+  </section>
+  </details>
+  </div>
+</main>
+</div>
+<script src="assets/menu.js"></script>
+</body>
+</html>
