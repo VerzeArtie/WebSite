@@ -39,6 +39,14 @@
 2. `assets/_nav.html` にリンクを追加して `tools/update-nav.sh` を実行
 3. `sitemap.xml` に URL を追記
 
+## アイテム・町・コマンドの内容
+
+- 数値と説明文は DungeonPlayer2 リポジトリのゲームデータ（`Item.cs`、`HomeTown.cs`、`ActionCommand.cs`、`SecondaryLogic.cs` など）が元。
+  ゲーム側を変更したら、対応するページも直すこと。
+- 説明文と実際の性能値が違うアイテムは、実際の性能値を載せている。
+- `dp2_items.html` は入口。一覧は `dp2_items_weapon` / `_armor` / `_accessory` / `_potion` の4ページ。
+- 終盤（ツァルマンの里・オーランの塔以降）は `<details class="spoiler">` で折りたたむ。ボスと物語の展開は載せない。
+
 ## 未対応（TODO）
 
 - **OGP画像**: `ogp.png`（1200x630）を配置し、全ページの `og:image` に適用済み。（2026-08-21 完了）

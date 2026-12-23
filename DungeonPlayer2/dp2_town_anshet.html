@@ -16,8 +16,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ja_JP">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="assets/styles.css?v=20260821b">
-<link rel="stylesheet" href="assets/pages.css?v=20260821b">
+<link rel="stylesheet" href="assets/styles.css?v=20261223">
+<link rel="stylesheet" href="assets/pages.css?v=20261223">
 </head>
 <body>
 <a class="skip-link" href="#main">本文へスキップ</a>
@@ -43,9 +43,17 @@
         <li class="section">・エリア一覧</li>
         <li><a href="dp2_town_anshet.html" class="active">アンシェット街</a></li>
         <li><a href="dp2_dungeon_esmiliagrassfield.html">エスミリア草原区域</a></li>
+        <li><a href="dp2_town_fazilcastle.html">ファージル宮殿</a></li>
+        <li><a href="dp2_town_cotuhsye.html">港町コチューシェ</a></li>
+        <li><a href="dp2_town_zhalman.html">ツァルマンの里</a></li>
+        <li><a href="dp2_town_parmetysia.html">パルメテイシア神殿</a></li>
 
         <li class="section">・アイテム</li>
         <li><a href="dp2_items.html">アイテム一覧</a></li>
+        <li><a href="dp2_items_weapon.html">武器</a></li>
+        <li><a href="dp2_items_armor.html">防具</a></li>
+        <li><a href="dp2_items_accessory.html">アクセサリ</a></li>
+        <li><a href="dp2_items_potion.html">ポーション</a></li>
 
         <li class="section">・パラメタ</li>
         <li><a href="dp2_param_core.html">コア</a></li>
@@ -57,11 +65,15 @@
         <li><a href="dp2_spell_ice.html">【氷】</a></li>
         <li><a href="dp2_spell_light.html">【聖】</a></li>
         <li><a href="dp2_spell_shadow.html">【闇】</a></li>
+        <li><a href="dp2_spell_force.html">【理】</a></li>
+        <li><a href="dp2_spell_voidchant.html">【空唱】</a></li>
         <li class="sub">スキル</li>
         <li><a href="dp2_skill_warrior.html">【戦士】</a></li>
         <li><a href="dp2_skill_guardian.html">【護衛】</a></li>
         <li><a href="dp2_skill_martialarts.html">【格闘】</a></li>
         <li><a href="dp2_skill_archery.html">【弓術】</a></li>
+        <li><a href="dp2_skill_truth.html">【心眼】</a></li>
+        <li><a href="dp2_skill_mindfulness.html">【無心】</a></li>
 
         <li class="section">・その他</li>
         <li><a href="diary.html">開発者日記</a></li>
@@ -100,21 +112,138 @@
 			<h3>主な施設</h3>
 			<ul class="features">
 				<li>ショップ</li>
-				　　　ファイン・ソード<br>
-				　　　ファイン・シールド<br>
-				　　　ファイン・ロッド<br>
-				　　　ファイン・ローブ<br>
-				　　　ブルー・ウィザード・ハット<br>
-				　　　ソード・オブ・ライフ<br>
-				　　　小さい赤ポーション<br>
-				　　　小さい青ポーション<br>
-				　　　小さい緑ポーション<br>
 				<li>宿屋</li>
-				　　バランス定食　・・・　力＋１、技＋１、知＋１<br>
-				　　山盛りごはんセット　・・・　体＋３<br>
 				<li>中央噴水広場</li>
 			</ul>
+		</section>
 
+		<section class="section">
+			<h2>ショップ</h2>
+			<div class="table-scroll"><table class="area-table">
+				<tr><th>品名</th><th>種類</th><th class="num">GOLD</th></tr>
+				<tr><td>ファイン・ソード</td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">650</td></tr>
+				<tr><td>ファイン・クロー</td><td><a href="dp2_items_weapon.html">爪</a></td><td class="num">550</td></tr>
+				<tr><td>ファイン・ランス</td><td><a href="dp2_items_weapon.html">槍</a></td><td class="num">720</td></tr>
+				<tr><td>ファイン・アックス</td><td><a href="dp2_items_weapon.html">斧</a></td><td class="num">1200</td></tr>
+				<tr><td>ファイン・オーブ</td><td><a href="dp2_items_weapon.html">水晶</a></td><td class="num">550</td></tr>
+				<tr><td>ファイン・ブック</td><td><a href="dp2_items_weapon.html">魔導書</a></td><td class="num">720</td></tr>
+				<tr><td>ファイン・ロッド</td><td><a href="dp2_items_weapon.html">杖</a></td><td class="num">650</td></tr>
+				<tr><td>ファイン・シールド</td><td><a href="dp2_items_armor.html">盾</a></td><td class="num">450</td></tr>
+				<tr><td>ファイン・アーマー</td><td><a href="dp2_items_armor.html">重鎧</a></td><td class="num">500</td></tr>
+				<tr><td>ファイン・クロス</td><td><a href="dp2_items_armor.html">舞踏衣</a></td><td class="num">400</td></tr>
+				<tr><td>ファイン・ローブ</td><td><a href="dp2_items_armor.html">ローブ</a></td><td class="num">700</td></tr>
+				<tr><td>ブルー・ウィザード・ハット</td><td><a href="dp2_items_accessory.html">アクセサリ</a></td><td class="num">2500</td></tr>
+				<tr><td>ソード・オブ・ライフ</td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">2100</td></tr>
+				<tr><td>小さい赤ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>小さい青ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>小さい緑ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>ウルフ製の舞踏衣 <span class="tag">合成</span></td><td><a href="dp2_items_armor.html">舞踏衣</a></td><td class="num">1100</td></tr>
+				<tr><td>甲殻の鎧 <span class="tag">合成</span></td><td><a href="dp2_items_armor.html">重鎧</a></td><td class="num">1600</td></tr>
+				<tr><td>ストライド・ウォーソード <span class="tag">合成</span></td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">1800</td></tr>
+				<tr><td>耐熱ポーション <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">400</td></tr>
+				<tr><td>キュア・シール <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">500</td></tr>
+				<tr><td>マジック・シール薬 <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">700</td></tr>
+			</table></div>
+			<p class="muted">「合成」の品は、素材を集めて合成すると店に並びます。</p>
+		</section>
+
+		<section class="section">
+			<h2>宿屋</h2>
+			<div class="table-scroll"><table class="area-table">
+				<tr><th>料理</th><th>内容</th><th>効果</th></tr>
+				<tr><td>バランス定食</td><td>体調を良くする事を意識して作られた定食。カロリーバランスが取れており、近隣の住人が良く食べに来る味付けとなっている。</td><td>力+1、技+1、知+1</td></tr>
+				<tr><td>山盛りごはんセット</td><td>腹ごしらえに最適なごはんセット。当然のごとく山盛りとなったごはんに加え、スタミナが十分につくおかずも多く盛られており、一部の客に人気がある</td><td>体+3</td></tr>
+				<tr><td>タップリ 力うどん <span class="tag">追加</span></td><td>力を付けたければ、まずはこのうどんセットで決まり。特別な理由はないが、これを食べた次の日、非常にやる気が出ると好評。</td><td>力+3、心+1</td></tr>
+				<tr><td>頭脳フライ定食 <span class="tag">追加</span></td><td>ウサギの肉を太陽の葉で包み込み、じっくりとフライ仕立てにした。味は非常に濃厚で特徴的。食べると脳内が活性化して知力がＵＰするというもっぱらの噂。</td><td>知+3、体+1、心+1</td></tr>
+				<tr><td>おかわり卵蕎麦 <span class="tag">追加</span></td><td>食べても食べても追加され続ける卵蕎麦。組み合わせが抜群で飽きがこない味がする。途中でストップと宣言しないと、ずっと食べ続けてしまうので止め時が肝心。</td><td>力+2、技+3、心+1</td></tr>
+			</table></div>
+			<p class="muted">「追加」の料理は、食材を集めるとメニューに加わります。</p>
+		</section>
+
+		<section class="section">
+			<h2>ショップ</h2>
+			<div class="table-scroll"><table class="area-table">
+				<tr><th>品名</th><th>種類</th><th class="num">GOLD</th></tr>
+				<tr><td>ファイン・ソード</td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">650</td></tr>
+				<tr><td>ファイン・クロー</td><td><a href="dp2_items_weapon.html">爪</a></td><td class="num">550</td></tr>
+				<tr><td>ファイン・ランス</td><td><a href="dp2_items_weapon.html">槍</a></td><td class="num">720</td></tr>
+				<tr><td>ファイン・アックス</td><td><a href="dp2_items_weapon.html">斧</a></td><td class="num">1200</td></tr>
+				<tr><td>ファイン・オーブ</td><td><a href="dp2_items_weapon.html">水晶</a></td><td class="num">550</td></tr>
+				<tr><td>ファイン・ブック</td><td><a href="dp2_items_weapon.html">魔導書</a></td><td class="num">720</td></tr>
+				<tr><td>ファイン・ロッド</td><td><a href="dp2_items_weapon.html">杖</a></td><td class="num">650</td></tr>
+				<tr><td>ファイン・シールド</td><td><a href="dp2_items_armor.html">盾</a></td><td class="num">450</td></tr>
+				<tr><td>ファイン・アーマー</td><td><a href="dp2_items_armor.html">重鎧</a></td><td class="num">500</td></tr>
+				<tr><td>ファイン・クロス</td><td><a href="dp2_items_armor.html">舞踏衣</a></td><td class="num">400</td></tr>
+				<tr><td>ファイン・ローブ</td><td><a href="dp2_items_armor.html">ローブ</a></td><td class="num">700</td></tr>
+				<tr><td>ブルー・ウィザード・ハット</td><td><a href="dp2_items_accessory.html">アクセサリ</a></td><td class="num">2500</td></tr>
+				<tr><td>ソード・オブ・ライフ</td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">2100</td></tr>
+				<tr><td>小さい赤ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>小さい青ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>小さい緑ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>ウルフ製の舞踏衣 <span class="tag">合成</span></td><td><a href="dp2_items_armor.html">舞踏衣</a></td><td class="num">1100</td></tr>
+				<tr><td>甲殻の鎧 <span class="tag">合成</span></td><td><a href="dp2_items_armor.html">重鎧</a></td><td class="num">1600</td></tr>
+				<tr><td>ストライド・ウォーソード <span class="tag">合成</span></td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">1800</td></tr>
+				<tr><td>耐熱ポーション <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">400</td></tr>
+				<tr><td>キュア・シール <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">500</td></tr>
+				<tr><td>マジック・シール薬 <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">700</td></tr>
+			</table></div>
+			<p class="muted">「合成」の品は、素材を集めて合成すると店に並びます。</p>
+		</section>
+
+		<section class="section">
+			<h2>宿屋</h2>
+			<div class="table-scroll"><table class="area-table">
+				<tr><th>料理</th><th>内容</th><th>効果</th></tr>
+				<tr><td>バランス定食</td><td>体調を良くする事を意識して作られた定食。カロリーバランスが取れており、近隣の住人が良く食べに来る味付けとなっている。</td><td>力+1、技+1、知+1</td></tr>
+				<tr><td>山盛りごはんセット</td><td>腹ごしらえに最適なごはんセット。当然のごとく山盛りとなったごはんに加え、スタミナが十分につくおかずも多く盛られており、一部の客に人気がある</td><td>体+3</td></tr>
+				<tr><td>タップリ 力うどん <span class="tag">追加</span></td><td>力を付けたければ、まずはこのうどんセットで決まり。特別な理由はないが、これを食べた次の日、非常にやる気が出ると好評。</td><td>力+3、心+1</td></tr>
+				<tr><td>頭脳フライ定食 <span class="tag">追加</span></td><td>ウサギの肉を太陽の葉で包み込み、じっくりとフライ仕立てにした。味は非常に濃厚で特徴的。食べると脳内が活性化して知力がＵＰするというもっぱらの噂。</td><td>知+3、体+1、心+1</td></tr>
+				<tr><td>おかわり卵蕎麦 <span class="tag">追加</span></td><td>食べても食べても追加され続ける卵蕎麦。組み合わせが抜群で飽きがこない味がする。途中でストップと宣言しないと、ずっと食べ続けてしまうので止め時が肝心。</td><td>力+2、技+3、心+1</td></tr>
+			</table></div>
+			<p class="muted">「追加」の料理は、食材を集めるとメニューに加わります。</p>
+		</section>
+
+		<section class="section">
+			<h2>ショップ</h2>
+			<div class="table-scroll"><table class="area-table">
+				<tr><th>品名</th><th>種類</th><th class="num">GOLD</th></tr>
+				<tr><td>ファイン・ソード</td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">650</td></tr>
+				<tr><td>ファイン・クロー</td><td><a href="dp2_items_weapon.html">爪</a></td><td class="num">550</td></tr>
+				<tr><td>ファイン・ランス</td><td><a href="dp2_items_weapon.html">槍</a></td><td class="num">720</td></tr>
+				<tr><td>ファイン・アックス</td><td><a href="dp2_items_weapon.html">斧</a></td><td class="num">1200</td></tr>
+				<tr><td>ファイン・オーブ</td><td><a href="dp2_items_weapon.html">水晶</a></td><td class="num">550</td></tr>
+				<tr><td>ファイン・ブック</td><td><a href="dp2_items_weapon.html">魔導書</a></td><td class="num">720</td></tr>
+				<tr><td>ファイン・ロッド</td><td><a href="dp2_items_weapon.html">杖</a></td><td class="num">650</td></tr>
+				<tr><td>ファイン・シールド</td><td><a href="dp2_items_armor.html">盾</a></td><td class="num">450</td></tr>
+				<tr><td>ファイン・アーマー</td><td><a href="dp2_items_armor.html">重鎧</a></td><td class="num">500</td></tr>
+				<tr><td>ファイン・クロス</td><td><a href="dp2_items_armor.html">舞踏衣</a></td><td class="num">400</td></tr>
+				<tr><td>ファイン・ローブ</td><td><a href="dp2_items_armor.html">ローブ</a></td><td class="num">700</td></tr>
+				<tr><td>ブルー・ウィザード・ハット</td><td><a href="dp2_items_accessory.html">アクセサリ</a></td><td class="num">2500</td></tr>
+				<tr><td>ソード・オブ・ライフ</td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">2100</td></tr>
+				<tr><td>小さい赤ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>小さい青ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>小さい緑ポーション</td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">150</td></tr>
+				<tr><td>ウルフ製の舞踏衣 <span class="tag">合成</span></td><td><a href="dp2_items_armor.html">舞踏衣</a></td><td class="num">1100</td></tr>
+				<tr><td>甲殻の鎧 <span class="tag">合成</span></td><td><a href="dp2_items_armor.html">重鎧</a></td><td class="num">1600</td></tr>
+				<tr><td>ストライド・ウォーソード <span class="tag">合成</span></td><td><a href="dp2_items_weapon.html">剣</a></td><td class="num">1800</td></tr>
+				<tr><td>耐熱ポーション <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">400</td></tr>
+				<tr><td>キュア・シール <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">500</td></tr>
+				<tr><td>マジック・シール薬 <span class="tag">合成</span></td><td><a href="dp2_items_potion.html">ポーション</a></td><td class="num">700</td></tr>
+			</table></div>
+			<p class="muted">「合成」の品は、素材を集めて合成すると店に並びます。</p>
+		</section>
+
+		<section class="section">
+			<h2>宿屋</h2>
+			<div class="table-scroll"><table class="area-table">
+				<tr><th>料理</th><th>内容</th><th>効果</th></tr>
+				<tr><td>バランス定食</td><td>体調を良くする事を意識して作られた定食。カロリーバランスが取れており、近隣の住人が良く食べに来る味付けとなっている。</td><td>力+1、技+1、知+1</td></tr>
+				<tr><td>山盛りごはんセット</td><td>腹ごしらえに最適なごはんセット。当然のごとく山盛りとなったごはんに加え、スタミナが十分につくおかずも多く盛られており、一部の客に人気がある</td><td>体+3</td></tr>
+				<tr><td>タップリ 力うどん <span class="tag">追加</span></td><td>力を付けたければ、まずはこのうどんセットで決まり。特別な理由はないが、これを食べた次の日、非常にやる気が出ると好評。</td><td>力+3、心+1</td></tr>
+				<tr><td>頭脳フライ定食 <span class="tag">追加</span></td><td>ウサギの肉を太陽の葉で包み込み、じっくりとフライ仕立てにした。味は非常に濃厚で特徴的。食べると脳内が活性化して知力がＵＰするというもっぱらの噂。</td><td>知+3、体+1、心+1</td></tr>
+				<tr><td>おかわり卵蕎麦 <span class="tag">追加</span></td><td>食べても食べても追加され続ける卵蕎麦。組み合わせが抜群で飽きがこない味がする。途中でストップと宣言しないと、ずっと食べ続けてしまうので止め時が肝心。</td><td>力+2、技+3、心+1</td></tr>
+			</table></div>
+			<p class="muted">「追加」の料理は、食材を集めるとメニューに加わります。</p>
 		</section>
 
 	</div>
