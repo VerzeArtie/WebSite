@@ -2,6 +2,11 @@
 
 2026-08-20 に iframe(frameset)構成を廃止し、各ページが独立したURLを持つ通常の静的サイトに変換した。
 
+## フォルダ名
+
+公開URLは小文字の `dungeonplayer2/`。サーバーは大文字と小文字を区別するため、このフォルダ名を大文字に変えないこと
+（2026-12-24 に `DungeonPlayer2` から改名。それまでは公開URLに更新が反映されていなかった）。
+
 ## 構成
 
 - `index.html` … トップページ（旧 `dp2_top.html` の内容）
@@ -28,7 +33,7 @@
 ブラウザのキャッシュで古いCSSが表示され続けるのを防ぐため、全ページの
 `styles.css?v=YYYYMMDD` / `pages.css?v=YYYYMMDD` の日付を更新すること。
 
-    cd DungeonPlayer2
+    cd dungeonplayer2
     sed -i "s|.css?v=[0-9]*|.css?v=$(date +%Y%m%d)|g" index.html dp2_*.html diary.html
 
 この番号を上げないと、既存の訪問者には変更が反映されない。
