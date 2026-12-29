@@ -86,6 +86,7 @@ html,body{height:auto;min-height:100%}
 .site-title a{color:#e6eef6;text-decoration:none}
 .content-header{position:sticky;top:0;z-index:20;background:#0b0f14;border-bottom:1px solid rgba(255,255,255,0.06)}
 .store-link{margin-left:auto;color:#04202b;background:var(--accent);text-decoration:none;font-size:.85rem;font-weight:700;padding:6px 12px;border-radius:6px;white-space:nowrap}
+.store-link + .store-link{margin-left:0}
 .store-link:hover{background:#a5e3ff}
 .sidebar .brand a{color:inherit;text-decoration:none}
 .menu-scroll{flex:1;overflow-y:auto;margin:0 -8px;padding:0 8px}
@@ -101,6 +102,13 @@ html,body{height:auto;min-height:100%}
   .content-body{padding:14px}
   .sidebar{overflow-y:auto}
   .store-link{font-size:.78rem;padding:5px 9px}
+}
+/* スマホ幅ではボタン2つが収まるよう「で入手」を省く */
+@media (max-width:600px){
+  .store-suffix{display:none}
+  .content-header{gap:8px;padding:12px 14px}
+  .store-link{font-size:.75rem;padding:5px 8px}
+  .site-title{font-size:.9rem}
 }
 
 /* ===== command tables (spell / skill pages, formerly styled by css/*.css) ===== */
